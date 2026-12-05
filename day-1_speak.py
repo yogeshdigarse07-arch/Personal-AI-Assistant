@@ -2,12 +2,6 @@ import pyttsx3
 import datetime
 
 
-# engine = pyttsx3.init('sapi5')
-
-# voices = engine.getProperty('voices')
-# engine.setProperty('voice',voices[0].id)
-# engine.setProperty('rate',175)
-# engine.setProperty('volume',1.0)
 
 def speak(text):
     print(f"Assistant: {text}")
